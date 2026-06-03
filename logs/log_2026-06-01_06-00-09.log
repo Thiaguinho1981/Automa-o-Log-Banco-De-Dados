@@ -1,0 +1,33 @@
+2026-06-01 06:00:09 | INFO | Arquivo de auditoria criado: C:\AutomacaoLog\logs\log_2026-06-01_06-00-09.log
+2026-06-01 06:00:09 | INFO | Iniciando execucao
+2026-06-01 06:00:09 | WARNING | Limite atingido | Disco livre: 14.9% | Livre: 44.48 GB
+2026-06-01 06:00:09 | INFO | Iniciando processamento de 3 banco(s)
+2026-06-01 06:00:09 | INFO | CTVoicer | Iniciando processamento do banco
+2026-06-01 06:00:09 | INFO | CTVoicer | Consultando arquivos de transaction log
+2026-06-01 06:00:10 | INFO | CTVoicer | Tamanho antes: 56630.31 MB | Arquivos de log encontrados: 1
+2026-06-01 06:00:10 | INFO | CTVoicer | Alterando recovery model para SIMPLE
+2026-06-01 06:00:11 | INFO | CTVoicer | Executando DBCC SHRINKFILE no log MODELO_NOVO_Log para 64 MB
+2026-06-01 06:03:31 | INFO | CTVoicer | Alterando recovery model para FULL
+2026-06-01 06:03:31 | INFO | CTVoicer | Consultando arquivos de transaction log
+2026-06-01 06:03:31 | INFO | CTVoicer | Tamanho depois: 64.94 MB | Limpo: 56565.38 MB
+2026-06-01 06:03:31 | INFO | CTVoicer | Status: OK | Antes: 56630.31 MB | Depois: 64.94 MB | Limpo: 56565.38 MB
+2026-06-01 06:03:31 | INFO | inlog | Iniciando processamento do banco
+2026-06-01 06:03:31 | INFO | inlog | Consultando arquivos de transaction log
+2026-06-01 06:03:31 | INFO | inlog | Tamanho antes: 62293.38 MB | Arquivos de log encontrados: 1
+2026-06-01 06:03:31 | INFO | inlog | Alterando recovery model para SIMPLE
+2026-06-01 06:03:32 | INFO | inlog | Executando DBCC SHRINKFILE no log MODELO_NOVO_Log para 64 MB
+2026-06-01 06:07:24 | INFO | inlog | Alterando recovery model para FULL
+2026-06-01 06:07:24 | INFO | inlog | Consultando arquivos de transaction log
+2026-06-01 06:07:24 | INFO | inlog | Tamanho depois: 64.94 MB | Limpo: 62228.44 MB
+2026-06-01 06:07:24 | INFO | inlog | Status: OK | Antes: 62293.38 MB | Depois: 64.94 MB | Limpo: 62228.44 MB
+2026-06-01 06:07:24 | INFO | Inlog_Teste | Iniciando processamento do banco
+2026-06-01 06:07:24 | INFO | Inlog_Teste | Consultando arquivos de transaction log
+2026-06-01 06:07:24 | INFO | Inlog_Teste | Tamanho antes: 31966.25 MB | Arquivos de log encontrados: 1
+2026-06-01 06:07:24 | INFO | Inlog_Teste | Alterando recovery model para SIMPLE
+2026-06-01 06:07:24 | INFO | Inlog_Teste | Executando DBCC SHRINKFILE no log MODELO_NOVO_Log para 64 MB
+2026-06-01 06:07:40 | INFO | Inlog_Teste | Alterando recovery model para FULL
+2026-06-01 06:07:40 | INFO | Inlog_Teste | Consultando arquivos de transaction log
+2026-06-01 06:07:40 | INFO | Inlog_Teste | Tamanho depois: 64.94 MB | Limpo: 31901.31 MB
+2026-06-01 06:07:40 | INFO | Inlog_Teste | Status: OK | Antes: 31966.25 MB | Depois: 64.94 MB | Limpo: 31901.31 MB
+2026-06-01 06:07:40 | INFO | Processamento concluido | Sucesso: 3 | Erro: 0
+2026-06-01 06:07:46 | INFO | Status final: execucao concluida | Sucesso: 3 | Erro: 0
